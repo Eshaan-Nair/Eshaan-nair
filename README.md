@@ -102,7 +102,7 @@ const eshaan: Developer = {
   <td width="50%">
 
 ### [ArcRift](https://github.com/Eshaan-Nair/ArcRift)
-Local-first persistent memory for AI tools. Hybrid RAG + Chrome Extension + MCP Server. **75 ⭐**
+Local-first persistent memory for AI tools. Hybrid RAG + Chrome Extension + MCP Server.
 
 `TypeScript` `SQLite` `MCP` `Chrome MV3` `Ollama`
 
