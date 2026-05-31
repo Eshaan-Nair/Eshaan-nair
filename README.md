@@ -40,7 +40,7 @@ const eshaan: Developer = {
 [![Stars](https://img.shields.io/github/stars/Eshaan-Nair/ArcRift?style=social)](https://github.com/Eshaan-Nair/ArcRift/stargazers)
 [![Forks](https://img.shields.io/github/forks/Eshaan-Nair/ArcRift?style=social)](https://github.com/Eshaan-Nair/ArcRift/network/members)
 [![npm version](https://img.shields.io/npm/v/arcrift-setup?color=CB3837&label=npx%20arcrift-setup&logo=npm)](https://www.npmjs.com/package/arcrift-setup)
-[![TypeScript](https://img.shields.io/badge/TypeScript-100%25-3178C6?logo=typescript&logoColor=white)](https://github.com/Eshaan-Nair/ArcRift)
+[![TypeScript](https://img.shields.io/badge/TypeScript-86.1%25-3178C6?logo=typescript&logoColor=white)](https://github.com/Eshaan-Nair/ArcRift)
 
 </div>
 
