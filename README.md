@@ -27,7 +27,7 @@ const eshaan: Developer = {
 };
 ```
 
-> **561 contributions** in the last year · Starstruck · Pull Shark · YOLO
+> Starstruck · Pull Shark · YOLO
 
 ---
 
@@ -191,7 +191,7 @@ An animated, CSS-only fluffy blue monster 404 page — because error pages don't
 
 <div align="center">
 
-**Starstruck** — Earned when a repo hits 16+ stars *(ArcRift: 75 ⭐)*
+**Starstruck** — Earned when a repo hits 16+ stars 
 
 **Pull Shark** — Multiple merged PRs to the community
 
