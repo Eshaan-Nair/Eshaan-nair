@@ -119,7 +119,7 @@ Splitwise-like app with a greedy dual-heap algorithm that resolves debts in mini
 <tr>
   <td width="50%">
 
-### [Khrishi Kisan AI]()
+### Khrishi Kisan AI
 ML-based crop yield prediction (R² = 0.87) on 12,000+ records + Ethereum smart contracts for tamper-proof storage.
 
 `Python` `Random Forest` `Flask` `Solidity` `Streamlit`
